@@ -4,9 +4,8 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1f6fe0?style=for-the-badge&logo=google-chrome&logoColor=white)](https://baraaelh.github.io/my-portfolio/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-1f6fe0?style=for-the-badge&logo=google-chrome&logoColor=white)](https://baraaelh.github.io/profile/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](http://www.linkedin.com/in/براء-الحداد-77766a398)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%D8%A8%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF-77766a398)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/970597347588)
 [![Khamsat](https://img.shields.io/badge/Khamsat-f5a623?style=for-the-badge)](https://khamsat.com/user/baraaa_el_hadadd)
 [![CV](https://img.shields.io/badge/Download%20CV-PDF-d9534f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Baraaelh/Baraaelh/raw/main/assets/Baraa-Al-Haddad-CV.pdf)
@@ -18,11 +17,12 @@
 
 ## 🚀 About Me
 
-Computer Science graduate (Al-Aqsa University) with **4 years** of experience in mobile development, and a **trainer** at Go Hub and Dakhl Academic Center. I build **Flutter** apps with clean, responsive UI, and I work as both **developer and system analyst** on my projects, from the idea and the screens to the working app.
+**Mobile Application Engineer** and Computer Science graduate (Al-Aqsa University) with **4 years** of experience building **Flutter** apps with clean, responsive UI. I work as both **developer and system analyst**, from the idea and the screens to the working app, and I'm a **trainer** at Go Hub and Dakhl Academic Center.
 
 - 📱 **Mobile:** cross-platform apps with Flutter
 - 💻 **Web:** front-end development (HTML, CSS, JS)
 - 🎨 **Design:** UI/UX in Figma, wireframes and prototypes
+- 🤖 **AI:** AI agents with n8n and LLMs (Claude, Gemini)
 - 📍 Based in Gaza, available for freelance work
 
 ---
@@ -40,7 +40,7 @@ Computer Science graduate (Al-Aqsa University) with **4 years** of experience in
 <td width="50%" valign="top">
 
 ### 🔎 Rajeali (رجعلي)
-<a href="https://baraaelh.github.io/my-portfolio/work/rajeali.html"><img src="assets/rajeali.jpg" alt="Rajeali"/></a>
+<a href="https://baraaelh.github.io/profile/work/rajeali.html"><img src="assets/rajeali.jpg" alt="Rajeali"/></a>
 
 Smart platform for managing lost and found items: login, item lists with filters, and map location.
 `Flutter` `Dart`
@@ -51,7 +51,7 @@ Smart platform for managing lost and found items: login, item lists with filters
 <td width="50%" valign="top">
 
 ### 🎬 Multicam Studio
-<a href="https://baraaelh.github.io/my-portfolio/work/multicam.html"><img src="assets/multicam.jpg" alt="Multicam Studio"/></a>
+<a href="https://baraaelh.github.io/profile/work/multicam.html"><img src="assets/multicam.jpg" alt="Multicam Studio"/></a>
 
 Multi-camera studio app built with Flutter.
 `Flutter` `Dart`
@@ -64,7 +64,7 @@ Multi-camera studio app built with Flutter.
 <td width="50%" valign="top">
 
 ### 💊 PharmacyLink
-<a href="https://baraaelh.github.io/my-portfolio/work/pharmacylink.html"><img src="assets/pharmacylink.jpg" alt="PharmacyLink"/></a>
+<a href="https://baraaelh.github.io/profile/work/pharmacylink.html"><img src="assets/pharmacylink.jpg" alt="PharmacyLink"/></a>
 
 Online pharmacy app with an AI assistant for medical consultations, local storage with SQLite, and a full Figma design system.
 `Flutter` `GetX` `Dio` `Figma`
@@ -154,38 +154,41 @@ An Arabic (RTL) clinic app covering the whole patient journey: onboarding, login
 
 ### 💼 Experience
 
-**Freelance Flutter Developer & System Analyst** · 2022 – Present
-Upwork, Mostaql, Khamsat and Bright Gaza. I take apps from the idea and requirements (BRD / SRS) through UI/UX to a working Flutter app. 5-star client review on Khamsat.
+**Software Engineer & Team Leader (Flutter)** · Taqaat Foundation, Gaza
+Jul 2026 – Oct 2026 (training program). Led a team of developers, contributed to application architecture and database design, and maintained technical documentation.
 
-**Flutter Developer & Team Leader** · Taqaat Foundation, Gaza
-Jul 2026 – Oct 2026 (second training program). Led a team and delivered Flutter apps.
+**Freelance Mobile & Frontend Developer** · 2022 – Present
+Upwork, Mostaql, Khamsat and Bright Gaza. I take apps from requirements (BRD / SRS) through UI/UX to a working Flutter app. 5-star client review on Khamsat.
 
-**Flutter Developer** · Taqaat Foundation, Gaza
-Oct 2025 – Jan 2026 (first training program). Built **Farah** and **PharmacyLink** during the Taqaat programs.
+**Field Data Entry & Support Officer** · World Food Programme & Global Communities · May 2026 – Nov 2026
+Held one-on-one sessions with 800 cases on using the Jawwal Pay and PalPay apps securely, entered and verified the data of all 800 cases, and prepared weekly reports for 6 months.
 
-**Trainer** · Go Hub · 2026
-Planned and delivered training sessions for learners.
+**Programmer (Flutter)** · Taqaat Foundation, Gaza
+Oct 2025 – Jan 2026 (training program). Built **Farah** and **PharmacyLink** features against relational back-ends and documented modules and workflows.
 
-**Trainer** · Dakhl Academic Center · 2026
-Delivered training sessions and guided trainees through practical work.
+**Trainer** · Go Hub and Dakhl Academic Center · 2026
+Planned and delivered training sessions, prepared material and exercises, and followed up with trainees.
 
-**Worked with international and local organizations**
-Roles: Data Entry, Coordinator and Field Supervisor, with the World Food Programme (WFP), Global Communities, and the local Al-Najd Foundation.
+**Data Entry & Reporting Officer** · Al-Najd Foundation, Gaza · Jun 2026 – Present
+Maintain project data records and produce statistical summaries for programme monitoring.
 
 **Flutter Course Author & Instructor**
-Designing a 7-week, 15-lecture Flutter course for beginners: Dart, widgets, layout, navigation, Cubit state management, REST APIs, Firebase, Figma-to-Flutter, publishing and freelancing.
+Designed a 7-week, 15-lecture beginner Flutter course: Dart, widgets, navigation, Cubit state management, REST APIs, Firebase, Figma-to-Flutter, publishing and freelancing.
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎓 Education
 
-**B.Sc. in Computer Science**
+**B.Sc. in Computer Science** · GPA 85% · 2021 – 2026
 Faculty of Engineering and Information Technology, Al-Aqsa University
 
 ### 📚 Courses
 
-- **Flutter course** · GSG · 2023
+- **Flutter & Mobile Development** · Gaza Sky Geeks (GSG) · 2023
+- **Artificial Intelligence programme** · UNDP
+- **AI Era training camp** · NEON
+- **Freelance Skills Training (30 h)** · DigiWork / GIZ
 
 ### 🧰 Core skills
 
@@ -194,10 +197,11 @@ Faculty of Engineering and Information Technology, Al-Aqsa University
 - **Design:** Figma, UI/UX, wireframes, prototypes
 - **Analysis:** BRD, SRS, user stories, sprint planning
 - **Web:** HTML, CSS, JavaScript
-- **Tools:** Git, GitHub, Photoshop
+- **AI:** LLM integration, AI agents, n8n workflows
+- **Tools:** Git, GitHub, Docker, Linux, Postman, Photoshop
 
 ### 🌍 Languages
-Arabic (native), English
+Arabic (native), English (professional)
 
 ### 🔗 Find me
 [Khamsat](https://khamsat.com/user/baraaa_el_hadadd) · [Instagram](https://instagram.com/baraa_alhadadd) · [GitHub](https://github.com/Baraaelh)
@@ -237,8 +241,6 @@ Arabic (native), English
   <img src="https://github-readme-stats.vercel.app/api?username=Baraaelh&show_icons=true&theme=tokyonight" alt="GitHub stats" height="165"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Baraaelh&layout=compact&theme=tokyonight" alt="Top languages" height="165"/>
 </div>
-
----
 
 ---
 
