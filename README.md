@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%D8%A8%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF-77766a398)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/970597347588)
 [![Khamsat](https://img.shields.io/badge/Khamsat-f5a623?style=for-the-badge)](https://khamsat.com/user/baraaa_el_hadadd)
-[![CV](https://img.shields.io/badge/Download%20CV-PDF-d9534f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Baraaelh/Baraaelh/raw/main/assets/Mobile Application Engineer_Baraa Alhaddad.pdf)
+[![CV](https://img.shields.io/badge/Download%20CV-PDF-d9534f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Baraaelh/Baraaelh/raw/main/assets/Mobile%20Application%20Engineer_Baraa%20Alhaddad.pdf)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/baraa_alhadadd)
 
 </div>
@@ -144,7 +144,7 @@ An Arabic (RTL) clinic app covering the whole patient journey: onboarding, login
 
 <div align="center">
 
-**[⬇️ Download my CV (PDF)](https://github.com/Baraaelh/Baraaelh/raw/main/assets/Baraa-Al-Haddad-CV.pdf)** · [View online](assets/Baraa-Al-Haddad-CV.pdf)
+**[⬇️ Download my CV (PDF)](https://github.com/Baraaelh/Baraaelh/raw/main/assets/Mobile%20Application%20Engineer_Baraa%20Alhaddad.pdf)** · [View online](assets/Mobile%20Application%20Engineer_Baraa%20Alhaddad.pdf)
 
 </div>
 
