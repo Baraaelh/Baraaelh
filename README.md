@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%D8%A8%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF-77766a398)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/970597347588)
 [![Khamsat](https://img.shields.io/badge/Khamsat-f5a623?style=for-the-badge)](https://khamsat.com/user/baraaa_el_hadadd)
-[![CV](https://img.shields.io/badge/Download%20CV-PDF-d9534f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Baraaelh/Baraaelh/raw/main/assets/Baraa-Al-Haddad-CV.pdf)
+[![CV](https://img.shields.io/badge/Download%20CV-PDF-d9534f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Baraaelh/Baraaelh/raw/main/assets/Baraa_AlHaddad_Senior_Mobile_Developer_CV.pdf)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/baraa_alhadadd)
 
 </div>
