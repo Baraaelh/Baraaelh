@@ -4,12 +4,24 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1f6fe0?style=for-the-badge&logo=google-chrome&logoColor=white)](https://baraaelh.github.io/profile/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f6fe0?style=for-the-badge&logo=google-chrome&logoColor=white)](https://baraa-elhaddad.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%D8%A8%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF-77766a398)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/970597347588)
 [![Khamsat](https://img.shields.io/badge/Khamsat-f5a623?style=for-the-badge)](https://khamsat.com/user/baraaa_el_hadadd)
 [![CV](https://img.shields.io/badge/Download%20CV-PDF-d9534f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Baraaelh/Baraaelh/raw/main/assets/Mobile%20Application%20Engineer_Baraa%20Alhaddad.pdf)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/baraa_alhadadd)
+
+<br>
+
+**Flutter apps &nbsp;·&nbsp; AI agents &nbsp;·&nbsp; Gaza**
+
+<br>
+
+<img src="assets/terminal-flutter.svg" alt="Flutter terminal" width="860"/>
+
+<br>
+
+[![Open my portfolio](https://img.shields.io/badge/%E2%86%92%20Open%20my%20new%20portfolio-baraa--elhaddad.pages.dev-1f6fe0?style=for-the-badge&logo=google-chrome&logoColor=white)](https://baraa-elhaddad.pages.dev/)
 
 </div>
 
@@ -161,10 +173,10 @@ Jul 2026 – Oct 2026 (training program). Led a team of developers, contributed 
 Upwork, Mostaql, Khamsat and Bright Gaza. I take apps from requirements (BRD / SRS) through UI/UX to a working Flutter app. 5-star client review on Khamsat.
 
 **Field Data Entry & Support Officer** · World Food Programme & Global Communities · May 2026 – Nov 2026
-Held one-on-one sessions with 800 cases on using the Jawwal Pay and PalPay apps securely, entered and verified the data of all 800 cases, and prepared weekly reports for 6 months.
+Handled 1500 cases: one-on-one sessions on using the Jawwal Pay and PalPay apps securely, data entry and verification for every case, and weekly reports for 6 months. Received training from Jawwal and PalPay as part of the work.
 
 **Programmer (Flutter)** · Taqaat Foundation, Gaza
-Oct 2025 – Jan 2026 (training program). Built **Farah** and **PharmacyLink** features against relational back-ends and documented modules and workflows.
+Oct 2025 – Jan 2026 (training program, CodeMap 1). Built **Farah** and **PharmacyLink** features against relational back-ends and documented modules and workflows.
 
 **Trainer** · Go Hub and Dakhl Academic Center · 2026
 Planned and delivered training sessions, prepared material and exercises, and followed up with trainees.
@@ -245,10 +257,6 @@ Arabic (native), English (professional)
 ---
 
 <div align="center">
-
-### 🧑‍💻 Terminal
-
-<img src="assets/terminal.svg" alt="terminal" width="720"/>
 
 ### 🐍 Contribution snake
 
